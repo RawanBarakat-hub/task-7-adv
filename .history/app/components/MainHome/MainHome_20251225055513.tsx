@@ -1,0 +1,23 @@
+import SectionCustomers from "../SectionCustomers/SectionCustomers"
+import SectionDestination from "../SectionDestination/SectionDestination"
+import SectionForm from "../SectionForm/SectionForm"
+import SectionOffers from "../SectionOffers/SectionOffers"
+import SectionPackages from "../SectionPackages/SectionPackages"
+import SectionTransportation from "../SectionTransportation/SectionTransportation"
+import SectionWebsite from "../SectionWebsite/SectionWebsite"
+
+const MainHome = () => {
+    return (
+        <main>
+            <SectionDestination/>
+            <
+            <SectionOffers/>
+            <SectionTransportation/>
+            <SectionForm/>
+            <SectionPackages/>
+            <SectionCustomers/>
+        </main>
+    )
+}
+
+export default MainHome
