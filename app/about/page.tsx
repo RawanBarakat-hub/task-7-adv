@@ -1,6 +1,6 @@
 "use client"
 import Hero from "../components/Hero/Hero"
-import MainAbout from "../MainAbout/MainAbout"
+import MainAbout from "../components/MainAbout/MainAbout"
 
 const About = () => {
     return (
