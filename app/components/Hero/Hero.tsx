@@ -9,11 +9,11 @@ const Hero = ({className,title,description,show}:HeroProps) => {
     const [active, setActive] = useState<"public" | "private">("public")
     return (
         <div className={`${className=="home"?"pt-63 lg:pt-74.75 h-fit 2xl:h-screen bg-[url('/assets/images/hero-home.jpg')]":
-        "pt-60 lg:pt-97.5 h-screen bg-[url('/assets/images/hero-about.jpg')]"} px-5 lg:px-20 2xl:px-62.5 flex flex-col items-center`}>
+        "pt-60 lg:pt-97.5 h-screen bg-[url('/assets/images/hero-about.jpg')]"} bg-cover px-5 lg:px-20 2xl:px-62.5 flex flex-col items-center`}>
             <h1 className={`${className=="home"?" mb-4":"mb-6"} font-podcast text-white text-2xl lg:text-7xl`}>{title}</h1>
             <p className={`${className=="home"?"mb-3.5 lg:mb-15":"mb-6"} text-center text-white text-2xl font-bold leading-none`}>{description}</p>
             {
-                show && <form>
+                show && <form className="pb-8">
                     <div className="bg-[#FFFFFF33] rounded-xl p-5">
                     <div className="flex">
                         <button onClick={() => setActive("public")} 
