@@ -10,7 +10,9 @@ const SectionDestination = () => {
     const [controls, setControls] = useState<{
         next: () => void
         prev: () => void
-    } | null>(null)
+        canPrev: boolean
+        canNext: boolean
+        } | null>(null)
     return (
         <section className="px-5 lg:px-20 2xl:px-62.5 pt-7 lg:pt-30.75 pb-9 lg:pb-30">
             <ArrowsTitle title="Explore Our Popular Destinantions "

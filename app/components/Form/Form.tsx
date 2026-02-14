@@ -7,7 +7,7 @@ import CustomDropdown from "../CustomDropdown/CustomDropdown";
 
 const Form = ({ className, inputs, submit, description, link }: FormProps) => {
     const [showPassword, setShowPassword] = useState(false);
-    const getOptionsByType = (type) => {
+    const getOptionsByType = (type:string) => {
     switch (type) {
         case "select-service":
         return serviceTypes;
@@ -19,7 +19,7 @@ const Form = ({ className, inputs, submit, description, link }: FormProps) => {
         return [];
     }
     };
-    const getImageByType = (type) => {
+    const getImageByType = (type:string) => {
         switch (type) {
             case "select-service":
             return {
@@ -87,7 +87,7 @@ const Form = ({ className, inputs, submit, description, link }: FormProps) => {
                 <button
                 type="button"
                 onClick={() => setShowPassword((prev) => !prev)}
-                className="absolute right-4 top-[52px]"
+                className="absolute right-4 top-13"
                 >
                 <img
                     src={

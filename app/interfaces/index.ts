@@ -18,7 +18,7 @@ export interface CardProps{
     show?:boolean;
 }
 export interface CardInfoProps{
-    className:string;
+    className?:string;
     image:Image;
     info?:string;
 }
@@ -62,8 +62,8 @@ export interface SelectProps{
 }
 export interface NavBarProps{
     image:Image;
-    items:Links;
-    options:SelectProps;
+    items:LinkProp[];
+    options:SelectProp[];
     btn_login:string;
     btn_signup:string;
 }
@@ -86,11 +86,11 @@ export interface CardPackagesProps{
     image:Image;
     title:string;
     price:string;
-    packages:CardInfoProps;
+    packages:CardInfoProps[];
 }
 export interface FooterProps{
     image:Image;
-    footerItems:FooterLinksProps;
+    footerItems:FooterLinksProps[];
     description:string;
 }
 export interface LinkFooter{

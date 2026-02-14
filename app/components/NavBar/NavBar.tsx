@@ -38,8 +38,8 @@ const NavBar = ({image,items,options,btn_login,btn_signup}:NavBarProps) => {
                         items?.map((item,index)=>{
                             return <li key={index}>
                                 <Link className={`font-semibold text-[20px] text-white
-                                        ${pathname === item.url && "border-b  border-[var(--color-primary-color)]"}`} 
-                                href={item.url}>{item.text}</Link>
+                                        ${pathname === item.url && "border-b  border-primary-color"}`} 
+                                href={item.url!}>{item.text}</Link>
                             </li>
                         })
                     }
@@ -62,8 +62,8 @@ const NavBar = ({image,items,options,btn_login,btn_signup}:NavBarProps) => {
                                     items?.map((item,index)=>{
                                         return <li key={index}>
                                             <Link className={`font-semibold text-[20px] text-white
-                                                    ${pathname === item.url && "border-b  border-[var(--color-primary-color)]"}`} 
-                                            href={item.url}>{item.text}</Link>
+                                                    ${pathname === item.url && "border-b  border-primary-color"}`} 
+                                            href={item.url!}>{item.text}</Link>
                                         </li>
                                     })
                                 }

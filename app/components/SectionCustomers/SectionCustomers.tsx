@@ -10,7 +10,9 @@ const SectionCustomers = ({className}:{className?:string}) => {
     const [controls, setControls] = useState<{
         next: () => void
         prev: () => void
-    } | null>(null)
+        canPrev: boolean
+        canNext: boolean
+        } | null>(null)
     return (
         <section className={`${className=="about" && "pt-9 lg:pt-30.75"} px-5 lg:px-20 2xl:px-62.5 mb-40`}>
             <ArrowsTitle title="Happy Customers Says"
